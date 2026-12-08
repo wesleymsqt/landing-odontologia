@@ -4,7 +4,7 @@
 
 Landing page for a dental clinic. **Esmalte Odontologia is a fictional client**: the clinic name, dentist, CRO numbers, address, hours and testimonials are placeholders until a real client is confirmed. No contact data is invented; the contact fields in `CONFIG` start empty. The site copy is in Brazilian Portuguese.
 
-The hero is a procedural molar made of glass. It floats in a soft aqua halo, follows the cursor and spins when clicked. While the hero is pinned, scrolling runs an "exam": a scanner ring travels down the tooth and reveals the **dentin** under the enamel, then the dentin opens in a cross-section to show the **pulp and root canals**. A caption in HTML names each layer, which ties the scene to the clinic's pitch (diagnosis with imaging before any treatment).
+The hero is a procedural molar made of glass. It floats in a soft aqua halo, follows the cursor and spins when clicked. While the hero is pinned, scrolling runs an "exam": a scanner ring travels down the tooth and reveals the **dentin** under the enamel, then the dentin opens in a cross-section to show the **pulp and root canals**. A vertical list in HTML (enamel, dentin, pulp and roots) highlights the current layer and fills a progress rail, which ties the scene to the clinic's pitch (diagnosis with imaging before any treatment).
 
 | Desktop | Mobile |
 | --- | --- |
@@ -29,7 +29,7 @@ The hero is a procedural molar made of glass. It floats in a soft aqua halo, fol
 Based on the user's references (glass/translucent 3D teeth with glow, elegant serif headlines mixed with italics, glassmorphism, aqua/teal on deep backgrounds). The brief asked for much stronger typography than the previous landing, so type carries the design.
 
 - **Palette:** night petrol `#0a1c22`, porcelain `#eef2f0`, enamel aqua `#9fe3dd` (`#22696b` for text on light), champagne `#e8cfa6`, ink `#10262d`.
-- **Typography:** **Bodoni Moda** (variable, optical size 6–96, roman and italic) for every heading, and **Hanken Grotesk** for text. Headlines are composed in lines: a roman statement and an indented italic continuation in a second color. Fluid `clamp()` sizes on a ~1.333 scale, tight negative tracking at display sizes, `kern`/`liga`/`dlig` features, a hanging opening quote, an italic drop cap, outlined italic step numerals and a per-letter masked reveal on the hero title.
+- **Typography:** **Newsreader** (variable, optical size 6–72, roman and italic) for headings, and **Hanken Grotesk** for text and small labels. A first pass used Bodoni Moda, but its hairlines were hard to read on Windows, so the display face moved to a lower-contrast serif. Headlines are composed in lines: a roman statement and an indented italic continuation in a second color. Fluid `clamp()` sizes on a ~1.333 scale (the hero title is also capped by viewport height so it never runs under the header), tight negative tracking at display sizes, a hanging opening quote, an italic drop cap, outlined italic step numerals and a per-letter masked reveal on the hero title.
 - **Mark:** a single-stroke molar (`assets/favicon.svg`, inline `#logo-mark`) next to an italic "Esmalte" wordmark.
 
 ## Techniques
@@ -87,7 +87,7 @@ landing-odontologia/
 - [Three.js](https://threejs.org/) 0.170.0 (ES modules via import map)
 - [GSAP](https://gsap.com/) 3.12.5 + ScrollTrigger (UMD)
 - [Lenis](https://lenis.darkroom.engineering/) 1.1.13 (UMD)
-- Google Fonts: Bodoni Moda, Hanken Grotesk
+- Google Fonts: Newsreader, Hanken Grotesk
 
 No build step. Everything loads from jsDelivr.
 

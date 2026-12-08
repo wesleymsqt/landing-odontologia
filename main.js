@@ -55,11 +55,11 @@ document.querySelectorAll('[data-cfg]').forEach((el) => {
   const k = document.querySelector('.hero__kicker');
   const parts = [CONFIG.city || 'Clínica odontológica', CONFIG.since ? `desde ${CONFIG.since}` : 'com hora marcada'];
   k.innerHTML = '';
-  k.append(parts[0]);
+  const part = (t) => Object.assign(document.createElement('span'), { textContent: t });
   const sep = document.createElement('span');
   sep.className = 'sep';
   sep.setAttribute('aria-hidden', 'true');
-  k.append(sep, parts[1]);
+  k.append(part(parts[0]), sep, part(parts[1]));
 }
 // Monograma com as iniciais do responsável técnico
 {
@@ -272,6 +272,7 @@ if (!reducedMotion) {
       scene3d?.setScroll(p);
       const active = p > 0.12;
       layers.classList.toggle('is-active', active);
+      layers.style.setProperty('--lp', Math.min(1, Math.max(0, (p - 0.12) / 0.8)).toFixed(3));
       const i = p < 0.36 ? 0 : p < 0.66 ? 1 : 2;
       if (i !== shown) { shown = i; setLayer(i); }
     },
