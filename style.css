@@ -324,7 +324,7 @@ em { font-style: italic; }
 .hero__title .ln--3 { font-size: 0.86em; line-height: 1; }
 .hero__title .ln--3 em { color: var(--champagne); }
 /* máscara para a entrada das letras */
-.hero__title .ln { overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.hero__title .ln { overflow: hidden; padding-block: 0.14em 0.1em; margin-block: -0.14em -0.1em; }
 .hero__title .ch { display: inline-block; will-change: transform; }
 
 .hero__lead {
